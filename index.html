@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title> MI primera pagina web </title>
+</head>
+
+<body style="background-color: rgb(218, 230, 241);">
+    <header>
+        <h1 style="font-family:'Courier New', Courier, monospace; color: rgb(208, 239, 240); background-color: darkcyan; text-align: center;"> Mi perfil profesional </h1>
+    </header>
+
+    <aside>
+        <h2>Datos adicionales</h2>
+        
+    </aside>
+
+    <main>
+        <h2 style="font-family:'Courier New', Courier, monospace; color: rgb(208, 239, 240); background-color: darkcyan;"> Un poco sobre mi </h2>
+
+        <p style="color: teal;"> Mi nombre es Keonjae Lee, soy nacido en Quito, pero desde pequeño vine a estudiar a Santo Domingo
+            actualmente estoy estudiando en la ESPE la carrera de ITIN y en esta clase de  Estoy aprendiendo HTML </p>
+    </main>
+
+    <nav>
+        <a href="#">
+            Home
+            <br />
+        </a>
+        <a href="#objetivo">
+            Objetivo
+            <br />
+        </a>
+        <a href="pages/intereses/intereses.html">
+            Intereses
+            <br />
+        </a>
+        <a href="pages/estudio/estudio.html">
+            Estudio
+            <br />
+        </a>
+        <a href="pages/cto/contacto.html">
+            Contacto
+            <br />
+        </a>
+        <a href="pages/buscar/buscar.html">
+            Buscar
+            <br />
+        </a>
+    </nav>
+
+    <div id="objetivo">
+        <h2 style="font-family:'Courier New', Courier, monospace; color: rgb(208, 239, 240); background-color: darkcyan;"> Mis objetivos </h2>
+        <p style="color: rgb(15, 116, 116);"> Quiero aprender a crear paginas web bien estructuradas, sin IA. </p>
+    </div>
+
+    <div id="intereses">
+        <h2 style="font-family:'Courier New', Courier, monospace; color: rgb(208, 239, 240); background-color: darkcyan;"> Mis intereses </h2>
+        <ul>
+            <li style="color: rgb(15, 116, 116);"> Diseno Web </li>
+            <li style="color: rgb(15, 116, 116);"> Programacion </li>
+            <li style="color: rgb(15, 116, 116);"> Tecnologia </li>
+        </ul>
+    </div>
+
+    <div class="seccion3">
+        <h2 style="font-family:'Courier New', Courier, monospace; color: rgb(208, 239, 240); background-color: darkcyan;"> Pasos para estudiar HTML </h2>
+        <ol>
+            <li style="color: rgb(15, 116, 116);"> Abrir el editor de codigo </li>
+            <li style="color: rgb(15, 116, 116);"> Crear el archivo .html </li>
+            <li style="color: rgb(15, 116, 116);"> Escribir etiquetas html </li>
+            <li style="color: rgb(15, 116, 116);"> Guardar y abrir en el navegador </li>
+        </ol>
+    </div>
+
+    <div class="seccion5">
+        <h2 style="font-family:'Courier New', Courier, monospace; color: rgb(208, 239, 240); background-color: darkcyan;"> Mi carro favorito</h2>
+        <figure>
+            <img src="img/images.jpeg" alt="Camaro">
+            <figcaption style="color: rgb(2, 73, 73);">Camaro</figcaption>
+        </figure>
+
+        <br />
+    </div>
+
+<section>
+    <iframe width="800" height="600" src="https://www.fcbarcelona.es/es/" frameborder="0" > </iframe>
+</section>
+
+<section>
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/yW4fqAhETp8?si=eKrQvF-OMuKjiGUV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</section>
+
+    <div>
+        <table border="5">
+            <tr>
+                <th>Dia</th>
+                <th>Actividad</th>
+            </tr>
+
+            <tr>
+                <td>Lunes</td>
+                <td> Practicar HTML</td>
+            </tr>
+
+            <tr>
+                <td>Martes</td>
+                <td>Repasar HTML</td>
+            </tr>
+
+            <tr>
+                <td>Miercoles</td>
+                <td> Evaluamos HTML</td>
+            </tr>
+
+            <tr>
+                <td>Jueves</td>
+                <td>Revisamos etiquetas HTML </td>
+            </tr>
+
+            <tr>
+                <td>Viernes</td>
+                <td>Enviamos el deber HTML </td>
+            </tr>
+
+
+        </table>
+        <br />
+    </div>
+
+    <div>
+        <h2 style="font-family:'Courier New', Courier, monospace; color: rgb(208, 239, 240); background-color: darkcyan;">Video de presentacion</h2>
+        <video src="video/videoEjemplo.mp4" controls width="300"  muted loop>
+
+            tu navegador no soporta video
+        </video>
+    </div>
+
+    <div>
+        <h2 style="font-family:'Courier New', Courier, monospace; color: rgb(208, 239, 240); background-color: darkcyan;">Audio de presentacion</h2>
+
+        <audio src="audio/MalaNoticia.mp3" controls loop preload="metada">
+
+            tu navegador no soporta audio
+
+        </audio>
+
+    </div>
+
+    <section class="formulario">
+        <h2>FORMULARIO</h2>
+        <form method="GET" action="pages/buscar.html">
+            <label for="tema">Tema</label>
+            <input type="text" id="tema" name="tema"> 
+            <button type="submit">
+                Buscar
+            </button>
+        </form>
+    </section>
+
+    <section>
+        <h2 style="font-family:'Courier New', Courier, monospace; color: rgb(208, 239, 240); background-color: darkcyan;">Publicaciones</h2>
+        <article>
+            <h3 style="font-family:'Courier New', Courier, monospace; color: rgb(208, 239, 240); background-color: darkcyan;"> Por que aprender HTML </h3>
+            <p> HTML nos permite crear la estructura de una pagina web de forma ordenada </p>
+        </article>
+
+        <article>
+            <h3 style="font-family:'Courier New', Courier, monospace; color: rgb(208, 239, 240); background-color: darkcyan;"> Importancia de la semantica </h3>
+            <p> Las etiquetas semanticas nos ayudan a comprender mejor el contenido de una pagina</p>
+            </articleas>
+    </section>
+
+    <footer>
+        <p>Creado por Keonjae Lee</p>
+        <p>Clase de Fundamentos Web</p>
+    </footer>
+
+</body>
+
+</html>
