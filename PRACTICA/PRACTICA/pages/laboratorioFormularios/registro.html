@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <h1 style="background-color: rgb(206, 160, 34); color: rgb(252, 252, 252);">Registro de Usuario</h1>
+</head>
+
+<body background="../../PRACTICA1.html" style="background-color: rgb(243, 241, 219);">
+
+    <nav background="../../PRACTICA1.html" style="background-color: rgb(228, 220, 186);">
+        <h3 style="background-color: rgb(206, 160, 34); color: rgb(252, 252, 252);">Navegación</h2>
+        <a href="/PRACTICA/pages/laboratorioFormularios/inicioSesion.html">
+            Home
+            <br />
+        </a>
+        <a href="#datos">
+            Datos personales
+
+            <br />
+        </a>
+        <a href="#fecha">
+            Fecha
+            <br />
+        </a>
+        <a href="#especialidad">
+            Especialidad
+            <br />
+        </a>
+        <a href="#intereses">
+            Intereses
+            <br /><br />
+        </a>
+    </nav>
+    <br />
+
+    <section style="background-color: rgb(228, 220, 186);">
+        <form action="inicioSesion.html" method="get">
+            <fieldset style="border: 2px solid rgb(206, 160, 34);">
+                <section>
+
+                    <div id="datos">
+                        <h3 style="background-color: rgb(206, 160, 34); color: rgb(252, 252, 252);">FORMULARIO DE
+                            CONTACTO
+                        </h3>
+                        <p>Complete sus datos para registrarse</p>
+
+                        <label for="nombre">Nombre completo:</label><br>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required minlength="3"
+                            maxlength="60"><br><br>
+                        <label for="correo">Correo electrónico:</label><br>
+                        <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required><br><br>
+                        <label for="asunto">Cedula:</label><br>
+                        <input type="text" id="asunto" name="asunto" placeholder="Cedula del usuario" required minlength="10" maxlength="10"><br><br>
+                    </div>
+
+                    <div id="fecha">
+                        <h4 style="background-color: rgb(206, 160, 34); color: rgb(252, 252, 252);">REGISTRO DE
+                            FECHA</h4>
+                        <p>Seleccione su fecha de nacimiento</p>
+                        <label for="fecha">Fecha:</label><br>
+                        <input type="date" id="fecha" name="fecha" required><br>
+                    </div>
+
+                    <div id="especialidad">
+                        <h3 style="background-color: rgb(206, 160, 34); color: rgb(252, 252, 252);">SELECCIÓN DE
+                            ESPECIALIDAD</h3>
+                        <p>Escoja la especialidad que le interese</p>
+
+                        <label for="categoria">Especialidad:</label><br><br>
+                        <select id="categoria" name="categoria" required>
+                            <option value="">Seleccione</option>
+                            <option value="ciberseguridad">Ciberseguridad</option>
+                            <option value="base">Base de datos</option>
+                            <option value="web">Desarrollo Web</option>
+                            <option value="redes">Redes</option>
+                        </select><br>
+                    </div>
+
+                    <div id="intereses">
+                        <h3 style="background-color: rgb(206, 160, 34); color: rgb(252, 252, 252);">
+                            INTERESES DE ESTUDIO</h3>
+                        <p>Escoja los temas que le interesen aprender</p>
+
+                        <input type="checkbox" id="html" name="intereses[]" value="html">
+                        <label for="html">HTML</label><br>
+                        <input type="checkbox" id="css" name="intereses[]" value="css">
+                        <label for="css">CSS</label><br>
+                        <input type="checkbox" id="javascript" name="intereses[]" value="javascript">
+                        <label for="javascript">JavaScript</label><br>
+                        <input type="checkbox" id="python" name="intereses[]" value="python">
+                        <label for="python">Python</label><br>
+                        <input type="checkbox" id="disenio" name="intereses[]" value="diseño">
+                        <label for="disenio">Diseño Web</label><br><br>
+                    </div>
+
+                    <button type="submit">Registrar</button><br><br>
+            </fieldset><br>
+        </form>
+    </section>
+
+    <footer style="background-color:  rgb(228, 220, 186) ;">
+        <p>Creado por Keonjae Lee</p>
+        <p>Clase de Fundamentos Web</p>
+    </footer>
+
+</body>
+
+</html>

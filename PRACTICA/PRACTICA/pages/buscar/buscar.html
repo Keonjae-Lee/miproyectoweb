@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+</head>
+
+<body background="../../PRACTICA1.html" style="background-color: rgb(243, 241, 219);">
+    <nav>
+        <a href="../../PRACTICA1.html">
+            Home
+            <br />
+        </a>
+        <a href="../intereses/intereses.html">
+            Intereses
+            <br />
+        </a>
+        <a href="../estudio/estudio.html">
+            Estudio
+            <br />
+        </a>
+        <a href="../cto/contacto.html">
+            Contacto
+            <br />
+        </a>
+        <a href="#">
+            Buscar
+            <br />
+        </a>
+    </nav>
+
+    <section id="busqueda" style="background-color:  rgb(228, 220, 186);">
+        <h2 style="background-color: rgb(206, 160, 34); color: rgb(252, 252, 252);"">Busqueda</h2>
+    <form action=" #" method="get">
+            <label for="texto">Buscar:</label><br>
+            <input type="text" id="texto" name="texto" placeholder="Escribe aqui..." required>
+
+            <br><br>
+
+            <label for="categoria">Categoria:</label><br>
+            <select id="categoria" name="categoria">
+                <option value="todo">Todo</option>
+                <option value="intereses">Intereses</option>
+                <option value="estudio">Estudio</option>
+                <option value="contacto">Contacto</option>
+            </select>
+
+            <br><br>
+
+            <input type="submit" value="Buscar">
+            </form>
+
+    </section>
+    <form action="#" method="get">
+        <section style="background-color: rgb(228, 220, 186);">
+            <h3 style="background-color: rgb(206, 160, 34); color: rgb(252, 252, 252);">FORMULARIO CLASE</h3>
+            <p>Escoga el dia y la materia que va a recibir </p>
+            <select id="dia" name="Dia">
+                <option value="lunes">Lunes</option>
+                <option value="martes">Martes</option>
+                <option value="miercoles">Miercoles</option>
+                <option value="jueves">Jueves</option>
+                <option value="viernes">Viernes</option>
+            </select>
+            <label for="texto"></label>
+            <input type="text" name="materia" placeholder="Materia">
+            <p>Escoga la hora</p>
+            <input type="time" min="07:00" max="15:00" step="1800" required>
+            <br><br>
+            <button type="submit">Enviar</button>
+            <br><br>
+        </section>
+
+    </form>
+
+    <section>
+        <form action="#" method="get">
+            <section style="background-color: rgb(228, 220, 186);">
+                <h3 style="background-color: rgb(206, 160, 34); color: rgb(252, 252, 252);">CONSULTA A LA COMUNIDAD</h3>
+                <h4 style="background-color: rgb(206, 160, 34); color: rgb(252, 252, 252);">Intereses</h4>
+                <p>Escoga los temas que le interesen</p>
+                <fieldset>
+                    <legend>Temas de interes</legend>
+                    <input type="checkbox" id="intereses" name="intereses" value="seguridad">
+                    <label for="seguridad">Seguridad ciudadana</label><br>
+                    <input type="checkbox" id="intereses" name="intereses" value="venecos">
+                    <label for="redes">Venezolanos en el pais</label><br>
+                    <input type="checkbox" id="intereses" name="intereses" value="delincuencia">
+                    <label for="delincuencia">Delincuencia</label><br>
+                    <input type="checkbox" id="intereses" name="intereses" value="trasporte">
+                    <label for="trasporte">Transporte publico</label><br>
+                    <input type="checkbox" id="intereses" name="intereses" value="ambiente">
+                    <label for="ambiente">Medio Ambiente</label><br>
+                    <input type="checkbox" id="intereses" name="intereses" value="farandula">
+                    <label for="farandula">Farandula</label><br>
+                    <input type="checkbox" id="intereses" name="intereses" value="deportes">
+                    <label for="deportes">Deportes</label><br>
+                    <input type="checkbox" id="intereses" name="intereses" value="salud">
+                    <label for="salud">Salud publica</label><br>
+                    <input type="checkbox" id="intereses" name="intereses" value="tecnologia">
+                    <label for="tecnologia">Tecnologia</label><br>
+                    <input type="checkbox" id="intereses" name="intereses" value="politica">
+                    <label for="politica">Politica</label><br>
+                </fieldset>
+
+
+                <h4 style="background-color: rgb(206, 160, 34); color: rgb(252, 252, 252);">Frencuencia</h4>
+                 <p>¿Con que frecuencia le gustaria recibir noticias sobre los temas que escogio?</p>
+                <fieldset>
+                    <legend>Frecuencia</legend>
+                    <input type="radio" id="diaria" name="frecuencia" value="diaria">
+                    <label for="diaria">Diaria</label><br>
+                    <input type="radio" id="dosemanal" name="frecuencia" value="dosemanal">
+                    <label for="dosemanal">Dos veces a la semana</label><br>
+                    <input type="radio" id="semanal" name="frecuencia" value="semanal">
+                    <label for="semanal">Una vez a la semana</label><br><br>
+                </fieldset><br>
+                <button type="submit">Enviar</button><br><br>
+            </section>
+        </form>
+    </section>
+
+    <footer style="background-color:  rgb(228, 220, 186) ;">
+        <p>Creado por Keonjae Lee</p>
+        <p>Clase de Fundamentos Web</p>
+    </footer>
+
+</body>
+
+</html>
